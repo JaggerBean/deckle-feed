@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "generated_at": "2026-12-26T21:39:20Z",
+ "catalog": {
+  "version": "2026-12-24T20:47:20Z",
+  "schema": 1,
+  "file": "catalog.db.gz",
+  "bytes": 34405325,
+  "sha256": "d8fdfec614f909c49ea101f80c49fc734b26a2cbeddf6b7bfac3f24b7048cd0d",
+  "printings": 156279
+ },
+ "prices": {
+  "as_of": "2026-12-26",
+  "built_at": "2026-12-26T21:38:12Z",
+  "file": "prices.tsv.gz",
+  "bytes": 3713569,
+  "sha256": "e5899cd9736f95cb10ced35250526899c7c91dce72cf1bc200455e0db9d047a5",
+  "rows": 404883,
+  "coverage": {
+   "mtg/tcgplayer/scryfall/USD": {
+    "printings": 102396,
+    "total": 111150,
+    "rows": 150803
+   },
+   "mtg/cardmarket/scryfall/EUR": {
+    "printings": 101891,
+    "total": 111150,
+    "rows": 151411
+   },
+   "ygo/tcgplayer/tcgcsv/USD": {
+    "printings": 43206,
+    "total": 45131,
+    "rows": 56723
+   },
+   "ygo/cardmarket/ygoprodeck/EUR": {
+    "printings": 45037,
+    "total": 45131,
+    "rows": 45037
+   }
+  },
+  "fx_eur_usd": 1.0695
+ }
+}
